@@ -1,50 +1,33 @@
+[project]
+name = "pragma-ds"
+version = "0.1.0"
+description = "Technical challenge for Senior Data Scientist role at Pragma S.A."
+authors = [
+    {name = "Daniel Gaitan Forero", email = "danielgaitanforero@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas (>=3.1.2,<4.0.0)",
+    "numpy (>=2.5.5,<3.0.0)",
+    "scikit-learn (>=1.10.0,<2.0.0)",
+    "lightgbm (>=4.7.0,<5.0.0)",
+    "xgboost (>=3.4.1,<4.0.0)",
+    "shap (>=0.54.1,<0.55.0)",
+    "matplotlib (>=3.11.2,<4.0.0)",
+    "seaborn (>=0.13.2,<0.14.0)"
+]
+
+[tool.poetry]
+packages = [{include = "pragma_challenge"}]
+
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
-[project]
-name = "pragma_challenge"
-version = "0.0.1"
-description = "Prueba_para_medir_habilidades_del_rol_cientifico_de_datos_senior"
-authors = [
-  { name = "daniel_gaitan_forero" },
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "ipykernel (>=7.4.0,<8.0.0)",
+    "ruff (>=0.17.8,<0.18.0)"
 ]
-
-readme = "README.md"
-classifiers = [
-    "Programming Language :: Python :: 3",
-    
-]
-dependencies = [
-    "black",
-    "flake8",
-    "ipython",
-    "isort",
-    "jupyterlab",
-    "matplotlib",
-    "notebook",
-    "numpy",
-    "pandas",
-    "pip",
-    "pytest",
-    "python-dotenv",
-    "scikit-learn",
-]
-requires-python = "~=3.12.0"
-
-[tool.black]
-line-length = 99
-include = '\.pyi?$'
-exclude = '''
-/(
-    \.git
-  | \.venv
-)/
-'''
-
-[tool.isort]
-profile = "black"
-known_first_party = ["pragma_challenge"]
-force_sort_within_sections = true
-
-
