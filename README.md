@@ -2,6 +2,8 @@
 
 Prueba técnica para el rol de Científico de Datos Senior en Pragma.
 
+**Entregables:** [Presentación (PDF)](notebooks/YouTube_Trending_US_Web_Traffic.pdf) · [Notebook](notebooks/Caso_Negocio_Tech_Analytics_Company_YT_trending.ipynb)
+
 ## Caso de negocio
 
 Una compañía que combina tecnología y analítica de datos va a lanzar su marca en Estados Unidos. Su estrategia es posicionar un canal propio de YouTube que genere tráfico hacia su sitio web y, más adelante, evaluar el uso de sponsors (creadores patrocinados) con el mayor potencial de retorno.
@@ -27,8 +29,8 @@ Fuera de alcance: código de producción, pruebas automatizadas, CI/CD y desplie
 
 | Archivo | Ubicación | Propósito |
 |---|---|---|
-| `Caso_Negocio_Tech_Analytics_Company_YT_trending.ipynb` | `notebooks/` | Análisis completo: datos, preparación, respuestas a las 5 preguntas, modelos y puntaje de sponsors |
-| `YouTube_Trending_US_Web_Traffic.pdf` | `notebooks/` | Presentación ejecutiva de 10 diapositivas con hallazgos y recomendaciones |
+| [`Caso_Negocio_Tech_Analytics_Company_YT_trending.ipynb`](notebooks/Caso_Negocio_Tech_Analytics_Company_YT_trending.ipynb) | `notebooks/` | Análisis completo: datos, preparación, respuestas a las 5 preguntas, modelos y puntaje de sponsors |
+| [`YouTube_Trending_US_Web_Traffic.pdf`](notebooks/YouTube_Trending_US_Web_Traffic.pdf) | `notebooks/` | Presentación ejecutiva de 10 diapositivas con hallazgos y recomendaciones |
 | `pyproject.toml`, `poetry.lock` | raíz | Dependencias del proyecto, para reproducir el entorno |
 
 ## Datos
