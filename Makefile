@@ -4,7 +4,7 @@
 
 PROJECT_NAME = pragma-ds
 PYTHON_VERSION = 3.12
-PYTHON_INTERPRETER = python
+PYTHON_INTERPRETER = python3
 
 #################################################################################
 # COMMANDS                                                                      #
@@ -26,18 +26,17 @@ clean:
 	find . -type d -name "__pycache__" -delete
 
 
-## Lint using flake8, black, and isort (use `make format` to do formatting)
+## Lint using ruff (use `make format` to fix and format)
 .PHONY: lint
 lint:
-	flake8 pragma_challenge
-	isort --check --diff pragma_challenge
-	black --check pragma_challenge
+	poetry run ruff check pragma_challenge
+	poetry run ruff format --check pragma_challenge
 
-## Format source code with black
+## Fix lint issues and format source code with ruff
 .PHONY: format
 format:
-	isort pragma_challenge
-	black pragma_challenge
+	poetry run ruff check --fix pragma_challenge
+	poetry run ruff format pragma_challenge
 
 
 
